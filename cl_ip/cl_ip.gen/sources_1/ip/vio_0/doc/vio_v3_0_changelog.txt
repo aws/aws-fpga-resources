@@ -1,3 +1,14 @@
+2026.1:
+ * Version 3.0 (Rev. 28)
+ * Updated IP packaging metadata to improve device-family filtering and align catalog visibility for supported devices, with no functional or interface behavior change.
+ * Migrated IP packaging metadata format and packaging structure for current tool flows, with no customer-facing RTL or interface changes.
+ * Subcore xilinx.com:ip:ltlib:1.0: Revision changes
+ * Subcore xilinx.com:ip:xsdbs:1.0: Internal naming cleanup and IP packaging metadata updates improve consistency and tool-flow compatibility without changing functional behavior.
+
+2025.2.1:
+ * Version 3.0 (Rev. 27)
+ * No changes
+
 2025.2:
  * Version 3.0 (Rev. 27)
  * No changes
@@ -281,7 +292,7 @@
  * Native Vivado Release
  * There have been no functional or interface changes to this IP.  The version number has changed to support unique versioning in Vivado starting with 2013.1.
 
-(c) Copyright 2000 - 2025 Advanced Micro Devices, Inc. All rights reserved.
+(c) Copyright 2000 - 2026 Advanced Micro Devices, Inc. All rights reserved.
 
 This file contains confidential and proprietary information
 of AMD and is protected under U.S. and international copyright

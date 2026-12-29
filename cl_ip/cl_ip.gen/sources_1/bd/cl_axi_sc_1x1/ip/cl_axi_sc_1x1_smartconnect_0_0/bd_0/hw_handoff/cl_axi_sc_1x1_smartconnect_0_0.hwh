@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Mon Dec  8 20:39:26 2025" VIVADOVERSION="2025.2">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Thu Jul  2 17:20:11 2026" VIVADOVERSION="2026.1">
 
   <SYSTEMINFO ARCH="virtexuplusHBM" DEVICE="xcvu47p" NAME="bd_6722" PACKAGE="fsvh2892" SPEEDGRADE="-2"/>
 
@@ -537,7 +537,9 @@
 
   <MODULES>
     <MODULE COREREVISION="0" FULLNAME="/clk_map/one" HWVERSION="2.0" INSTANCE="clk_map_one" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xlconstant" VLNV="xilinx.com:ip:xlconstant:2.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/ilconstant/1_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="CONST_VAL" VALUE="0x1"/>
         <PARAMETER NAME="CONST_WIDTH" VALUE="1"/>
@@ -555,7 +557,7 @@
     </MODULE>
     <MODULE COREREVISION="17" FULLNAME="/clk_map/psr0" HWVERSION="5.0" INSTANCE="clk_map_psr0" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="proc_sys_reset" VLNV="xilinx.com:ip:proc_sys_reset:5.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=proc_sys_reset;v=v5_0;d=pg164-proc-sys-reset.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/proc_sys_reset/5_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_AUX_RESET_HIGH" VALUE="0"/>
@@ -605,7 +607,7 @@
     </MODULE>
     <MODULE COREREVISION="17" FULLNAME="/clk_map/psr_aclk" HWVERSION="5.0" INSTANCE="clk_map_psr_aclk" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="proc_sys_reset" VLNV="xilinx.com:ip:proc_sys_reset:5.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=proc_sys_reset;v=v5_0;d=pg164-proc-sys-reset.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/proc_sys_reset/5_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_AUX_RESET_HIGH" VALUE="0"/>
@@ -661,7 +663,7 @@
     </MODULE>
     <MODULE COREREVISION="17" FULLNAME="/clk_map/psr_aclk1" HWVERSION="5.0" INSTANCE="clk_map_psr_aclk1" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="proc_sys_reset" VLNV="xilinx.com:ip:proc_sys_reset:5.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=proc_sys_reset;v=v5_0;d=pg164-proc-sys-reset.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/proc_sys_reset/5_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_AUX_RESET_HIGH" VALUE="0"/>
@@ -713,9 +715,9 @@
       </PORTS>
       <BUSINTERFACES/>
     </MODULE>
-    <MODULE COREREVISION="18" FULLNAME="/m00_exit_pipeline/m00_exit" HWVERSION="1.0" INSTANCE="m00_exit_pipeline_m00_exit" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_exit" VLNV="xilinx.com:ip:sc_exit:1.0">
+    <MODULE COREREVISION="19" FULLNAME="/m00_exit_pipeline/m00_exit" HWVERSION="1.0" INSTANCE="m00_exit_pipeline_m00_exit" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_exit" VLNV="xilinx.com:ip:sc_exit:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_exit/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ADDR_WIDTH" VALUE="64"/>
@@ -1554,7 +1556,7 @@
     </MODULE>
     <MODULE COREREVISION="11" FULLNAME="/m00_sc2axi" HWVERSION="1.0" INSTANCE="m00_sc2axi" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_sc2axi" VLNV="xilinx.com:ip:sc_sc2axi:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_sc2axi/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ARPAYLD_WIDTH" VALUE="170"/>
@@ -2041,7 +2043,7 @@
     </MODULE>
     <MODULE COREREVISION="11" FULLNAME="/s00_axi2sc" HWVERSION="1.0" INSTANCE="s00_axi2sc" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_axi2sc" VLNV="xilinx.com:ip:sc_axi2sc:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_axi2sc/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ARPAYLD_WIDTH" VALUE="170"/>
@@ -2528,7 +2530,7 @@
     </MODULE>
     <MODULE COREREVISION="16" FULLNAME="/s00_entry_pipeline/s00_mmu" HWVERSION="1.0" INSTANCE="s00_entry_pipeline_s00_mmu" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_mmu" VLNV="xilinx.com:ip:sc_mmu:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_mmu/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ADDR_WIDTH" VALUE="64"/>
@@ -5202,7 +5204,7 @@
     </MODULE>
     <MODULE COREREVISION="16" FULLNAME="/s00_entry_pipeline/s00_si_converter" HWVERSION="1.0" INSTANCE="s00_entry_pipeline_s00_si_converter" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_si_converter" VLNV="xilinx.com:ip:sc_si_converter:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_si_converter/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ADDR_WIDTH" VALUE="64"/>
@@ -7107,7 +7109,7 @@
     </MODULE>
     <MODULE COREREVISION="12" FULLNAME="/s00_entry_pipeline/s00_transaction_regulator" HWVERSION="1.0" INSTANCE="s00_entry_pipeline_s00_transaction_regulator" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_transaction_regulator" VLNV="xilinx.com:ip:sc_transaction_regulator:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_transaction_regulator/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ADDR_WIDTH" VALUE="64"/>
@@ -7734,7 +7736,7 @@
     </MODULE>
     <MODULE COREREVISION="19" FULLNAME="/s00_nodes/s00_ar_node" HWVERSION="1.0" INSTANCE="s00_nodes_s00_ar_node" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_node" VLNV="xilinx.com:ip:sc_node:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_node/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ACLKEN_CONVERSION" VALUE="0"/>
@@ -7937,7 +7939,7 @@
     </MODULE>
     <MODULE COREREVISION="19" FULLNAME="/s00_nodes/s00_aw_node" HWVERSION="1.0" INSTANCE="s00_nodes_s00_aw_node" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_node" VLNV="xilinx.com:ip:sc_node:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_node/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ACLKEN_CONVERSION" VALUE="0"/>
@@ -8140,7 +8142,7 @@
     </MODULE>
     <MODULE COREREVISION="19" FULLNAME="/s00_nodes/s00_b_node" HWVERSION="1.0" INSTANCE="s00_nodes_s00_b_node" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_node" VLNV="xilinx.com:ip:sc_node:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_node/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ACLKEN_CONVERSION" VALUE="0"/>
@@ -8343,7 +8345,7 @@
     </MODULE>
     <MODULE COREREVISION="19" FULLNAME="/s00_nodes/s00_r_node" HWVERSION="1.0" INSTANCE="s00_nodes_s00_r_node" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_node" VLNV="xilinx.com:ip:sc_node:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_node/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ACLKEN_CONVERSION" VALUE="0"/>
@@ -8546,7 +8548,7 @@
     </MODULE>
     <MODULE COREREVISION="19" FULLNAME="/s00_nodes/s00_w_node" HWVERSION="1.0" INSTANCE="s00_nodes_s00_w_node" IPTYPE="BUS" IS_ENABLE="1" MODCLASS="BUS" MODTYPE="sc_node" VLNV="xilinx.com:ip:sc_node:1.0">
       <DOCUMENTS>
-        <DOCUMENT SOURCE="http://www.xilinx.com/cgi-bin/docs/ipdoc?c=smartconnect;v=v1_0;d=pg247-smartconnect.pdf"/>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/sc_node/1_0"/>
       </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_ACLKEN_CONVERSION" VALUE="0"/>

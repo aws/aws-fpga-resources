@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Mon Dec  8 20:30:14 2025" VIVADOVERSION="2025.2">
+<EDKSYSTEM EDWVERSION="1.2" TIMESTAMP="Thu Jul  2 17:03:31 2026" VIVADOVERSION="2026.1">
 
   <SYSTEMINFO ARCH="virtexuplusHBM" DEVICE="xcvu47p" NAME="bd_a493" PACKAGE="fsvh2892" SPEEDGRADE="-2"/>
 
@@ -14,7 +14,7 @@
         <CONNECTION INSTANCE="lut_buffer" PORT="capture_i"/>
       </CONNECTIONS>
     </PORT>
-    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="S_BSCAN_drck" SIGIS="clk" SIGNAME="lut_buffer_drck_i">
+    <PORT DIR="I" NAME="S_BSCAN_drck" SIGIS="clk" SIGNAME="lut_buffer_drck_i">
       <CONNECTIONS>
         <CONNECTION INSTANCE="lut_buffer" PORT="drck_i"/>
       </CONNECTIONS>
@@ -39,7 +39,7 @@
         <CONNECTION INSTANCE="lut_buffer" PORT="shift_i"/>
       </CONNECTIONS>
     </PORT>
-    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="S_BSCAN_tck" SIGIS="clk" SIGNAME="lut_buffer_tck_i">
+    <PORT DIR="I" NAME="S_BSCAN_tck" SIGIS="clk" SIGNAME="lut_buffer_tck_i">
       <CONNECTIONS>
         <CONNECTION INSTANCE="lut_buffer" PORT="tck_i"/>
       </CONNECTIONS>
@@ -59,7 +59,7 @@
         <CONNECTION INSTANCE="lut_buffer" PORT="tms_i"/>
       </CONNECTIONS>
     </PORT>
-    <PORT CLKFREQUENCY="100000000" DIR="I" NAME="S_BSCAN_update" SIGIS="clk" SIGNAME="lut_buffer_update_i">
+    <PORT DIR="I" NAME="S_BSCAN_update" SIGIS="clk" SIGNAME="lut_buffer_update_i">
       <CONNECTIONS>
         <CONNECTION INSTANCE="lut_buffer" PORT="update_i"/>
       </CONNECTIONS>
@@ -92,7 +92,9 @@
 
   <MODULES>
     <MODULE COREREVISION="1" FULLNAME="/lut_buffer" HWVERSION="2.0" INSTANCE="lut_buffer" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="lut_buffer" VLNV="xilinx.com:ip:lut_buffer:2.0">
-      <DOCUMENTS/>
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/lut_buffer/2_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_EN_BSCANID_VEC" VALUE="0"/>
         <PARAMETER NAME="Component_Name" VALUE="bd_a493_lut_buffer_0"/>
@@ -255,8 +257,10 @@
         </BUSINTERFACE>
       </BUSINTERFACES>
     </MODULE>
-    <MODULE COREREVISION="5" FULLNAME="/xsdbm" HWVERSION="3.0" INSTANCE="xsdbm" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xsdbm" VLNV="xilinx.com:ip:xsdbm:3.0">
-      <DOCUMENTS/>
+    <MODULE COREREVISION="6" FULLNAME="/xsdbm" HWVERSION="3.0" INSTANCE="xsdbm" IPTYPE="PERIPHERAL" IS_ENABLE="1" MODCLASS="PERIPHERAL" MODTYPE="xsdbm" VLNV="xilinx.com:ip:xsdbm:3.0">
+      <DOCUMENTS>
+        <DOCUMENT SOURCE="https://support.amd.com/documentation/ipcores/xsdbm/3_0"/>
+      </DOCUMENTS>
       <PARAMETERS>
         <PARAMETER NAME="C_BSCANID" VALUE="76546592"/>
         <PARAMETER NAME="C_BSCAN_MODE" VALUE="0"/>

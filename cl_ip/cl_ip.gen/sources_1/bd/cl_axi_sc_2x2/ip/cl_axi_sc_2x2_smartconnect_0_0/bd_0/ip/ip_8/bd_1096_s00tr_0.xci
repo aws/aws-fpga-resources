@@ -2,7 +2,7 @@
   "schema": "xilinx.com:schema:json_instance:1.0",
   "ip_inst": {
     "xci_name": "bd_1096_s00tr_0",
-    "cell_name": "s00_entry_pipeline/s00_transaction_regulator",
+    "cell_name": "s00_transaction_regulator",
     "component_reference": "xilinx.com:ip:sc_transaction_regulator:1.0",
     "ip_revision": "12",
     "gen_directory": ".",
@@ -73,7 +73,7 @@
         "OUTPUTDIR": [ { "value": "." } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "../../../../../ipshared" } ],
-        "SWVERSION": [ { "value": "2025.2" } ],
+        "SWVERSION": [ { "value": "2026.1" } ],
         "SYNTHESISFLOW": [ { "value": "GLOBAL" } ]
       }
     },
@@ -366,5 +366,5 @@
       }
     }
   },
-  "checksum": "e1480e87"
+  "checksum": "f0666e8e"
 }

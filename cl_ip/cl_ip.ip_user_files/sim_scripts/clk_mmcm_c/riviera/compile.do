@@ -4,33 +4,19 @@ onerror {quit -force}
 transcript on
 
 vlib work
-vlib riviera/xilinx_vip
 vlib riviera/xpm
 vlib riviera/xil_defaultlib
 
-vmap xilinx_vip riviera/xilinx_vip
 vmap xpm riviera/xpm
 vmap xil_defaultlib riviera/xil_defaultlib
 
-vlog -work xilinx_vip  -incr -l smartconnect_v1_0 -l axi_vip_v1_1_22 "+incdir+$XILINX_VIVADO/data/xilinx_vip/include" -l xilinx_vip -l xpm -l xil_defaultlib \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/axi4stream_vip_axi4streampc.sv" \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/axi_vip_axi4pc.sv" \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/xil_common_vip_pkg.sv" \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/axi4stream_vip_pkg.sv" \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/axi_vip_pkg.sv" \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/axi4stream_vip_if.sv" \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/axi_vip_if.sv" \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/clk_vip_if.sv" \
-"$XILINX_VIVADO/data/xilinx_vip/hdl/rst_vip_if.sv" \
-
-vlog -work xpm  -incr -l smartconnect_v1_0 -l axi_vip_v1_1_22 "+incdir+../../../ipstatic" "+incdir+$XILINX_VIVADO/data/rsb/busdef" "+incdir+$XILINX_VIVADO/data/xilinx_vip/include" -l xilinx_vip -l xpm -l xil_defaultlib \
+vlog -work xpm  -incr "+incdir+../../../ipstatic" "+incdir+$XILINX_VIVADO/data/rsb/busdef" -l xpm -l xil_defaultlib \
 "$XILINX_VIVADO/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv" \
-"$XILINX_VIVADO/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
 
 vcom -work xpm -93  -incr \
 "$XILINX_VIVADO/data/ip/xpm/xpm_VCOMP.vhd" \
 
-vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../ipstatic" "+incdir+$XILINX_VIVADO/data/rsb/busdef" "+incdir+$XILINX_VIVADO/data/xilinx_vip/include" -l xilinx_vip -l xpm -l xil_defaultlib \
+vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../ipstatic" "+incdir+$XILINX_VIVADO/data/rsb/busdef" -l xpm -l xil_defaultlib \
 "../../../../cl_ip.gen/sources_1/ip/clk_mmcm_c/clk_mmcm_c_mmcm_pll_drp.v" \
 
 vcom -work xil_defaultlib -93  -incr \
@@ -47,7 +33,7 @@ vcom -work xil_defaultlib -93  -incr \
 "../../../../cl_ip.gen/sources_1/ip/clk_mmcm_c/clk_mmcm_c_clk_wiz_drp.vhd" \
 "../../../../cl_ip.gen/sources_1/ip/clk_mmcm_c/clk_mmcm_c_axi_clk_config.vhd" \
 
-vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../ipstatic" "+incdir+$XILINX_VIVADO/data/rsb/busdef" "+incdir+$XILINX_VIVADO/data/xilinx_vip/include" -l xilinx_vip -l xpm -l xil_defaultlib \
+vlog -work xil_defaultlib  -incr -v2k5 "+incdir+../../../ipstatic" "+incdir+$XILINX_VIVADO/data/rsb/busdef" -l xpm -l xil_defaultlib \
 "../../../../cl_ip.gen/sources_1/ip/clk_mmcm_c/clk_mmcm_c_clk_wiz.v" \
 "../../../../cl_ip.gen/sources_1/ip/clk_mmcm_c/clk_mmcm_c.v" \
 

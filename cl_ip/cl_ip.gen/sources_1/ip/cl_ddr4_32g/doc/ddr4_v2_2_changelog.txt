@@ -1,3 +1,12 @@
+2026.1:
+ * Version 2.2 (Rev. 30)
+ * General: Added DCIRESET when the banks 60, 65 or 70 having ddr4 ports with DCI Standard.
+ * General: Added LOW BRAM .elf when Self-refresh, Save restore and MCS ECC is disabled.
+
+2025.2.1:
+ * Version 2.2 (Rev. 29)
+ * Revision change in one or more subcores
+
 2025.2:
  * Version 2.2 (Rev. 28)
  * General: Updated for 2025.2
@@ -292,7 +301,7 @@
  * Resolved issue related to [Xicom 50-24] error message occurring after programming device.
  * Resolved issue related to customization GUI showing incorrect Enable Chip Select Pin option when recustomizing IP.
 
-(c) Copyright 2013 - 2025 Advanced Micro Devices, Inc. All rights reserved.
+(c) Copyright 2013 - 2026 Advanced Micro Devices, Inc. All rights reserved.
 
 This file contains confidential and proprietary information
 of AMD and is protected under U.S. and international copyright

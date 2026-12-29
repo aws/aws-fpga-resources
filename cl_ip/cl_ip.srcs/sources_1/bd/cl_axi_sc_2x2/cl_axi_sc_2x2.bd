@@ -7,7 +7,7 @@
       "name": "cl_axi_sc_2x2",
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "synth_flow_mode": "None",
-      "tool_version": "2025.2",
+      "tool_version": "2026.1",
       "validated": "true"
     },
     "design_tree": {
@@ -1291,14 +1291,17 @@
     "components": {
       "smartconnect_0": {
         "vlnv": "xilinx.com:ip:smartconnect:1.0",
-        "ip_revision": "28",
+        "ip_revision": "29",
         "xci_name": "cl_axi_sc_2x2_smartconnect_0_0",
         "xci_path": "ip/cl_axi_sc_2x2_smartconnect_0_0/cl_axi_sc_2x2_smartconnect_0_0.xci",
         "inst_hier_path": "smartconnect_0",
         "has_run_ip_tcl": "true",
         "parameters": {
           "ADVANCED_PROPERTIES": {
-            "value": " __view__ { functional { S01_Entry { PKT_R_THR 512 PKT_W_THR 64 } S00_Buffer { R_SIZE 512 W_SIZE 512 } S01_Buffer { R_SIZE 512 W_SIZE 512 } S00_Entry { PKT_R_THR 512 PKT_W_THR 64 } } }"
+            "value": [
+              "__view__ {functional { S01_Entry { PKT_R_THR 512 PKT_W_THR 64 } S00_Buffer { R_SIZE 512 W_SIZE 512 } S01_Buffer { R_SIZE 512 W_SIZE 512 } S00_Entry { PKT_R_THR 512 PKT_W_THR 64 } }}",
+              "__experimental_features__ {legacy_low_area_mode 1}"
+            ]
           },
           "NUM_CLKS": {
             "value": "1"

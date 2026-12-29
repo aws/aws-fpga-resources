@@ -1,3 +1,12 @@
+2026.1:
+ * Version 1.0 (Rev. 20)
+ * General: Updated for 2026.1
+ * Revision change in one or more subcores
+
+2025.2.1:
+ * Version 1.0 (Rev. 19)
+ * Revision change in one or more subcores
+
 2025.2:
  * Version 1.0 (Rev. 18)
  * General: Updated for 2025.2
@@ -180,7 +189,7 @@
  * Version 1.0
  * General: Initial Release
 
-(c) Copyright 2017 - 2025 Advanced Micro Devices, Inc. All rights reserved.
+(c) Copyright 2017 - 2026 Advanced Micro Devices, Inc. All rights reserved.
 
 This file contains confidential and proprietary information
 of AMD and is protected under U.S. and international copyright
