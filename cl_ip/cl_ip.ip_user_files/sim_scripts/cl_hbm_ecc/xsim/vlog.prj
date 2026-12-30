@@ -1,0 +1,14 @@
+sv xil_defaultlib -i "$XILINX_VIVADO/data/rsb/busdef" --include "$XILINX_VIVADO/data/xilinx_vip/include" --include "../../../../cl_ip.gen/sources_1/ip/cl_hbm_ecc/hdl/rtl" --include "../../../ipstatic/verif/model" \
+"../../../../cl_ip.gen/sources_1/ip/cl_hbm_ecc/hdl/rtl/hbm_v1_0_18.sv" \
+
+sv hbm_v1_0_18 -i "$XILINX_VIVADO/data/rsb/busdef" --include "$XILINX_VIVADO/data/xilinx_vip/include" --include "../../../../cl_ip.gen/sources_1/ip/cl_hbm_ecc/hdl/rtl" --include "../../../ipstatic/verif/model" \
+"../../../ipstatic/hdl/hbm_v1_0_vl_rfs.sv" \
+
+sv xil_defaultlib -i "$XILINX_VIVADO/data/rsb/busdef" --include "$XILINX_VIVADO/data/xilinx_vip/include" --include "../../../../cl_ip.gen/sources_1/ip/cl_hbm_ecc/hdl/rtl" --include "../../../ipstatic/verif/model" \
+"../../../../cl_ip.gen/sources_1/ip/cl_hbm_ecc/verif/model/hbm_model.sv" \
+"../../../../cl_ip.gen/sources_1/ip/cl_hbm_ecc/sim/cl_hbm_ecc.sv" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
