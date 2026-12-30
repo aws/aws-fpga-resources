@@ -1,3 +1,11 @@
+2026.1:
+ * Version 2.1 (Rev. 37)
+ * IP packaging metadata was migrated to the latest schema and catalog structure for tool compatibility, with no functional or interface behavior changes.
+
+2025.2.1:
+ * Version 2.1 (Rev. 36)
+ * No changes
+
 2025.2:
  * Version 2.1 (Rev. 36)
  * General: Updated clock domain constraints
@@ -300,7 +308,7 @@
  * Native Vivado Release
  * There have been no functional or interface changes to this IP.  The version number has changed to support unique versioning in Vivado starting with 2013.1.
 
-(c) Copyright 2012 - 2025 Advanced Micro Devices, Inc. All rights reserved.
+(c) Copyright 2012 - 2026 Advanced Micro Devices, Inc. All rights reserved.
 
 This file contains confidential and proprietary information
 of AMD and is protected under U.S. and international copyright

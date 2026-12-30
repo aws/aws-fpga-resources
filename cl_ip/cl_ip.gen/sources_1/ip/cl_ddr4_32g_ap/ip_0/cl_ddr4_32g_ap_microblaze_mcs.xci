@@ -3,7 +3,7 @@
   "ip_inst": {
     "xci_name": "cl_ddr4_32g_ap_microblaze_mcs",
     "component_reference": "xilinx.com:ip:microblaze_mcs:3.0",
-    "ip_revision": "27",
+    "ip_revision": "28",
     "gen_directory": ".",
     "parameters": {
       "component_parameters": {
@@ -118,12 +118,12 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Flow" } ],
-        "IPREVISION": [ { "value": "27" } ],
+        "IPREVISION": [ { "value": "28" } ],
         "MANAGED": [ { "value": "TRUE" } ],
         "OUTPUTDIR": [ { "value": "." } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
-        "SWVERSION": [ { "value": "2025.2" } ],
+        "SWVERSION": [ { "value": "2026.1" } ],
         "SYNTHESISFLOW": [ { "value": "GLOBAL" } ]
       }
     },
@@ -142,9 +142,9 @@
         "TRACE_dcache_read": [ { "direction": "out" } ],
         "TRACE_dcache_req": [ { "direction": "out" } ],
         "TRACE_delay_slot": [ { "direction": "out" } ],
-        "TRACE_ex_piperun": [ { "direction": "out" } ],
         "TRACE_exception_kind": [ { "direction": "out", "size_left": "0", "size_right": "4" } ],
         "TRACE_exception_taken": [ { "direction": "out" } ],
+        "TRACE_ex_piperun": [ { "direction": "out" } ],
         "TRACE_icache_hit": [ { "direction": "out" } ],
         "TRACE_icache_rdy": [ { "direction": "out" } ],
         "TRACE_icache_req": [ { "direction": "out" } ],
@@ -161,12 +161,12 @@
         "TRACE_reg_addr": [ { "direction": "out", "size_left": "0", "size_right": "4" } ],
         "TRACE_reg_write": [ { "direction": "out" } ],
         "TRACE_valid_instr": [ { "direction": "out" } ],
-        "IO_addr_strobe": [ { "direction": "out" } ],
         "IO_address": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "IO_addr_strobe": [ { "direction": "out" } ],
         "IO_byte_enable": [ { "direction": "out", "size_left": "3", "size_right": "0" } ],
+        "IO_ready": [ { "direction": "in", "driver_value": "0" } ],
         "IO_read_data": [ { "direction": "in", "size_left": "31", "size_right": "0", "driver_value": "0" } ],
         "IO_read_strobe": [ { "direction": "out" } ],
-        "IO_ready": [ { "direction": "in", "driver_value": "0" } ],
         "IO_write_data": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
         "IO_write_strobe": [ { "direction": "out" } ]
       },
@@ -209,12 +209,12 @@
           "abstraction_type": "xilinx.com:interface:mcsio_bus_rtl:1.0",
           "mode": "master",
           "port_maps": {
-            "ADDR_STROBE": [ { "physical_name": "IO_addr_strobe" } ],
             "ADDRESS": [ { "physical_name": "IO_address" } ],
+            "ADDR_STROBE": [ { "physical_name": "IO_addr_strobe" } ],
             "BYTE_ENABLE": [ { "physical_name": "IO_byte_enable" } ],
+            "READY": [ { "physical_name": "IO_ready" } ],
             "READ_DATA": [ { "physical_name": "IO_read_data" } ],
             "READ_STROBE": [ { "physical_name": "IO_read_strobe" } ],
-            "READY": [ { "physical_name": "IO_ready" } ],
             "WRITE_DATA": [ { "physical_name": "IO_write_data" } ],
             "WRITE_STROBE": [ { "physical_name": "IO_write_strobe" } ]
           }
@@ -235,9 +235,9 @@
             "DCACHE_READ": [ { "physical_name": "TRACE_dcache_read" } ],
             "DCACHE_REQ": [ { "physical_name": "TRACE_dcache_req" } ],
             "DELAY_SLOT": [ { "physical_name": "TRACE_delay_slot" } ],
-            "EX_PIPERUN": [ { "physical_name": "TRACE_ex_piperun" } ],
             "EXCEPTION_KIND": [ { "physical_name": "TRACE_exception_kind" } ],
             "EXCEPTION_TAKEN": [ { "physical_name": "TRACE_exception_taken" } ],
+            "EX_PIPERUN": [ { "physical_name": "TRACE_ex_piperun" } ],
             "ICACHE_HIT": [ { "physical_name": "TRACE_icache_hit" } ],
             "ICACHE_RDY": [ { "physical_name": "TRACE_icache_rdy" } ],
             "ICACHE_REQ": [ { "physical_name": "TRACE_icache_req" } ],
@@ -259,5 +259,5 @@
       }
     }
   },
-  "checksum": "685f44e1"
+  "checksum": "c3a20b07"
 }

@@ -3,7 +3,7 @@
   "ip_inst": {
     "xci_name": "cl_clk_axil_xbar",
     "component_reference": "xilinx.com:ip:axi_crossbar:2.1",
-    "ip_revision": "38",
+    "ip_revision": "39",
     "gen_directory": "../../../../cl_ip.gen/sources_1/ip/cl_clk_axil_xbar",
     "parameters": {
       "component_parameters": {
@@ -1218,7 +1218,7 @@
         "C_AXI_PROTOCOL": [ { "value": "2", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_NUM_ADDR_RANGES": [ { "value": "1", "resolve_type": "generated", "format": "long", "usage": "all" } ],
         "C_M_AXI_BASE_ADDR": [ { "value": "0x00000000000580000000000000054000000000000005200000000000000510000000000000050000", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
-        "C_M_AXI_ADDR_WIDTH": [ { "value": "0x0000000c0000000c0000000c0000000c0000000c", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
+        "C_M_AXI_ADDR_WIDTH": [ { "value": "0x0000000C0000000C0000000C0000000C0000000C", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
         "C_S_AXI_BASE_ID": [ { "value": "0x00000000", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
         "C_S_AXI_THREAD_ID_WIDTH": [ { "value": "0x00000000", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
         "C_AXI_SUPPORTS_USER_SIGNALS": [ { "value": "0", "resolve_type": "generated", "format": "long", "usage": "all" } ],
@@ -1255,12 +1255,12 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Flow" } ],
-        "IPREVISION": [ { "value": "38" } ],
+        "IPREVISION": [ { "value": "39" } ],
         "MANAGED": [ { "value": "TRUE" } ],
         "OUTPUTDIR": [ { "value": "../../../../cl_ip.gen/sources_1/ip/cl_clk_axil_xbar" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
-        "SWVERSION": [ { "value": "2025.2" } ],
+        "SWVERSION": [ { "value": "2026.1" } ],
         "SYNTHESISFLOW": [ { "value": "GLOBAL" } ]
       }
     },
@@ -1695,5 +1695,5 @@
       }
     }
   },
-  "checksum": "773a5560"
+  "checksum": "bd7d7e56"
 }

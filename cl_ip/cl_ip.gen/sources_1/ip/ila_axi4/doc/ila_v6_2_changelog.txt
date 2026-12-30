@@ -1,3 +1,19 @@
+2026.1:
+ * Version 6.2 (Rev. 20)
+ * Added validation to report a clear error when any ILA probe port is left unconnected in block designs.
+ * Updated CDC constraints with targeted waivers to reduce intermittent CDC-10 methodology violations seen in implementation flows.
+ * IP packaging metadata was migrated and standardized for newer packaging schema, with no intended functional behavior change.
+ * Subcore xilinx.com:ip:blk_mem_gen:8.3: IP packaging metadata updates only for 2026.1 release flow; no customer-visible functional, interface, timing, or performance changes.
+ * Subcore xilinx.com:ip:blk_mem_gen:8.4: Improved UltraRAM inference control and refreshed IP packaging metadata format, with no functional behavior change to generated Block Memory Generator logic.
+ * Subcore xilinx.com:ip:fifo_generator:13.1: IP packaging metadata modernization for better tool compatibility and catalog integration, with no customer-visible functional RTL changes.
+ * Subcore xilinx.com:ip:ltlib:1.0: Revision changes
+ * Subcore xilinx.com:ip:xsdbm:3.0: Revision changes
+ * Subcore xilinx.com:ip:xsdbs:1.0: Internal naming cleanup and IP packaging metadata updates improve consistency and tool-flow compatibility without changing functional behavior.
+
+2025.2.1:
+ * Version 6.2 (Rev. 19)
+ * No changes
+
 2025.2:
  * Version 6.2 (Rev. 19)
  * General: Added DRC if probe port left open
@@ -295,7 +311,7 @@
  * Version 2.0
  * Native Vivado Release
 
-(c) Copyright 2000 - 2025 Advanced Micro Devices, Inc. All rights reserved.
+(c) Copyright 2000 - 2026 Advanced Micro Devices, Inc. All rights reserved.
 
 This file contains confidential and proprietary information
 of AMD and is protected under U.S. and international copyright

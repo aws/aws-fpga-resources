@@ -3,7 +3,7 @@
   "ip_inst": {
     "xci_name": "clk_mmcm_hbm",
     "component_reference": "xilinx.com:ip:clk_wiz:6.0",
-    "ip_revision": "17",
+    "ip_revision": "19",
     "gen_directory": "../../../../cl_ip.gen/sources_1/ip/clk_mmcm_hbm",
     "parameters": {
       "component_parameters": {
@@ -598,12 +598,12 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Flow" } ],
-        "IPREVISION": [ { "value": "17" } ],
+        "IPREVISION": [ { "value": "19" } ],
         "MANAGED": [ { "value": "TRUE" } ],
         "OUTPUTDIR": [ { "value": "../../../../cl_ip.gen/sources_1/ip/clk_mmcm_hbm" } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
-        "SWVERSION": [ { "value": "2025.2" } ],
+        "SWVERSION": [ { "value": "2026.1" } ],
         "SYNTHESISFLOW": [ { "value": "GLOBAL" } ]
       }
     },
@@ -770,5 +770,5 @@
       }
     }
   },
-  "checksum": "5b3a2c37"
+  "checksum": "9a00aa0a"
 }

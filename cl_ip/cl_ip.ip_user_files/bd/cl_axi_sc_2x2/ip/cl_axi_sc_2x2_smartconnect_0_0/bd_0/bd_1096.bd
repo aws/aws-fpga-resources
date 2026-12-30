@@ -8,7 +8,7 @@
       "rev_ctrl_bd_flag": "RevCtrlBdOff",
       "scoped": "true",
       "synth_flow_mode": "None",
-      "tool_version": "2025.2",
+      "tool_version": "2026.1",
       "validated": "true"
     },
     "design_tree": {
@@ -6250,7 +6250,7 @@
         "components": {
           "m00_exit": {
             "vlnv": "xilinx.com:ip:sc_exit:1.0",
-            "ip_revision": "18",
+            "ip_revision": "19",
             "xci_name": "bd_1096_m00e_0",
             "xci_path": "ip/ip_31/bd_1096_m00e_0.xci",
             "inst_hier_path": "m00_exit_pipeline/m00_exit",
@@ -7661,7 +7661,7 @@
         "components": {
           "m01_exit": {
             "vlnv": "xilinx.com:ip:sc_exit:1.0",
-            "ip_revision": "18",
+            "ip_revision": "19",
             "xci_name": "bd_1096_m01e_0",
             "xci_path": "ip/ip_38/bd_1096_m01e_0.xci",
             "inst_hier_path": "m01_exit_pipeline/m01_exit",

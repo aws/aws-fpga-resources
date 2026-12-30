@@ -1,3 +1,11 @@
+2026.1:
+ * Version 3.0 (Rev. 16)
+ * Revision change in one or more subcores
+
+2025.2.1:
+ * Version 3.0 (Rev. 15)
+ * No changes
+
 2025.2:
  * Version 3.0 (Rev. 15)
  * General: Migrating to inline hdl IPs.
@@ -214,7 +222,7 @@
  * Version 1.0
  * Native Vivado Release
 
-(c) Copyright 2015 - 2025 Advanced Micro Devices, Inc. All rights reserved.
+(c) Copyright 2015 - 2026 Advanced Micro Devices, Inc. All rights reserved.
 
 This file contains confidential and proprietary information
 of AMD and is protected under U.S. and international copyright

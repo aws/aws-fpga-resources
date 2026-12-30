@@ -4,7 +4,7 @@
     "xci_name": "bd_1535_microblaze_I_0",
     "cell_name": "microblaze_I",
     "component_reference": "xilinx.com:ip:microblaze:11.0",
-    "ip_revision": "16",
+    "ip_revision": "17",
     "gen_directory": ".",
     "parameters": {
       "component_parameters": {
@@ -414,12 +414,12 @@
       },
       "runtime_parameters": {
         "IPCONTEXT": [ { "value": "IP_Integrator" } ],
-        "IPREVISION": [ { "value": "16" } ],
+        "IPREVISION": [ { "value": "17" } ],
         "MANAGED": [ { "value": "TRUE" } ],
         "OUTPUTDIR": [ { "value": "." } ],
         "SELECTEDSIMMODEL": [ { "value": "" } ],
         "SHAREDDIR": [ { "value": "." } ],
-        "SWVERSION": [ { "value": "2025.2" } ],
+        "SWVERSION": [ { "value": "2026.1" } ],
         "SYNTHESISFLOW": [ { "value": "GLOBAL" } ]
       }
     },
@@ -535,7 +535,7 @@
             "ADDR_WIDTH": [ { "value": "32", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "all" } ],
             "DATA_WIDTH": [ { "value": "32", "value_permission": "bd", "resolve_type": "dependent", "format": "long", "usage": "all" } ],
             "PROTOCOL": [ { "value": "STANDARD", "value_permission": "bd", "resolve_type": "dependent", "usage": "all" } ],
-            "HAS_PROT": [ { "value": "0", "value_src": "default_prop", "value_permission": "bd", "resolve_type": "generated", "usage": "all" } ],
+            "HAS_PROT": [ { "value": "0", "value_src": "default_prop", "value_permission": "bd", "resolve_type": "generated", "format": "long", "usage": "all" } ],
             "READ_WRITE_MODE": [ { "value": "READ_WRITE", "value_src": "constant", "value_permission": "bd", "usage": "all" } ]
           },
           "port_maps": {
@@ -591,9 +591,9 @@
             "DCACHE_READ": [ { "physical_name": "Trace_DCache_Read" } ],
             "DCACHE_REQ": [ { "physical_name": "Trace_DCache_Req" } ],
             "DELAY_SLOT": [ { "physical_name": "Trace_Delay_Slot" } ],
-            "EX_PIPERUN": [ { "physical_name": "Trace_EX_PipeRun" } ],
             "EXCEPTION_KIND": [ { "physical_name": "Trace_Exception_Kind" } ],
             "EXCEPTION_TAKEN": [ { "physical_name": "Trace_Exception_Taken" } ],
+            "EX_PIPERUN": [ { "physical_name": "Trace_EX_PipeRun" } ],
             "ICACHE_HIT": [ { "physical_name": "Trace_ICache_Hit" } ],
             "ICACHE_RDY": [ { "physical_name": "Trace_ICache_Rdy" } ],
             "ICACHE_REQ": [ { "physical_name": "Trace_ICache_Req" } ],
@@ -655,5 +655,5 @@
       }
     }
   },
-  "checksum": "823c8c58"
+  "checksum": "e72085ab"
 }
